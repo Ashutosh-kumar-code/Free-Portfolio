@@ -147,9 +147,18 @@ import Home_svglobalin from "../../assets/images/Home-svglobalin.png";
 import Puri_Mineral_and_Chemicals from "../../assets/images/Puri-Mineral-and-Chemicals.png";
 import Home_alyahgeneraltrading from "../../assets/images/Home-alyahgeneraltrading.png";
 import Water_atdoor from "../../assets/images/wateratdoor.png";
+import siiamiihub from "../../assets/images/siiamiihub.png";
 
 const ProjectDone = ({ refs }) => {
   const webProjects = [
+      {
+      skill: "Web Developer",
+      web_image: siiamiihub,
+      topic_name: "SiamiiMart",
+      description:
+        "WaterAtDoor is an online platf It offers secure payments, fast delivery, and quality products delivered conveniently to your doorstep.",
+      live_link: "https://localmall.siamii.com/",
+    },
      {
       skill: "Web Developer",
       web_image: Water_atdoor,
