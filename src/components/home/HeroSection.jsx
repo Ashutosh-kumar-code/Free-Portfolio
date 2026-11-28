@@ -99,7 +99,7 @@ const HeroSection = ({ scrollToSection, refs }) => {
             {/* Stats */}
             <div className="hero-stats grid grid-cols-3 gap-3 mt-10 w-full max-w-sm lg:max-w-none">
               {[
-                { value: "5+", label: "Years Exp.", icon: "🏆" },
+                { value: "4+", label: "Years Exp.", icon: "🏆" },
                 { value: "10+", label: "Projects", icon: "🚀" },
                 { value: "8+", label: "Happy Clients", icon: "😊" },
               ].map((stat, i) => (
