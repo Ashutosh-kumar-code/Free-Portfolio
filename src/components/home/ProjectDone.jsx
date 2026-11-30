@@ -153,6 +153,7 @@ import new_jodhpur_namkin from "../../assets/images/newjodhpurnamkin.png";
 import anand_sweets from "../../assets/images/anadsweets.png";
 import gopal_sweets from "../../assets/images/gopalsweets.png";
 import nextavista from "../../assets/images/nextavista.png";
+import pragati_coaching from "../../assets/images/pragaticoaching.png";
 
 const ProjectDone = ({ refs }) => {
   const webProjects = [
@@ -171,6 +172,14 @@ const ProjectDone = ({ refs }) => {
       description:
         "A modern medical clinic website for Rewari Clinic, Rajpura, featuring clinic timings, live open status, services, patient reviews and quick call & directions.",
       live_link: "https://rewariclinic.webnora.in/",
+    },
+    {
+      skill: "Web Developer",
+      web_image: pragati_coaching,
+      topic_name: "Pragati Classes",
+      description:
+        "A coaching institute website for Pragati Classes, Rewari, for JEE, NEET & Boards prep, featuring courses, results, faculty, batches & fees and scholarship test registration.",
+      live_link: "https://pragaticoachingwebsite.vercel.app/",
     },
     {
       skill: "Web Developer",
