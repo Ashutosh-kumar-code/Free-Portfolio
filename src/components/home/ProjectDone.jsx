@@ -148,17 +148,62 @@ import Puri_Mineral_and_Chemicals from "../../assets/images/Puri-Mineral-and-Che
 import Home_alyahgeneraltrading from "../../assets/images/Home-alyahgeneraltrading.png";
 import Water_atdoor from "../../assets/images/wateratdoor.png";
 import siiamiihub from "../../assets/images/siiamiihub.png";
+import rewari_clinic from "../../assets/images/rewariclinic.png";
+import new_jodhpur_namkin from "../../assets/images/newjodhpurnamkin.png";
+import anand_sweets from "../../assets/images/anadsweets.png";
+import gopal_sweets from "../../assets/images/gopalsweets.png";
+import nextavista from "../../assets/images/nextavista.png";
 
 const ProjectDone = ({ refs }) => {
   const webProjects = [
-      {
+    {
       skill: "Web Developer",
-      web_image: siiamiihub,
-      topic_name: "SiamiiMart",
+      web_image: nextavista,
+      topic_name: "NextaVista Solutions",
       description:
-        "WaterAtDoor is an online platf It offers secure payments, fast delivery, and quality products delivered conveniently to your doorstep.",
-      live_link: "https://localmall.siamii.com/",
+        "A sleek, dark-themed agency website for NextaVista Solutions, showcasing their digital services, solutions, past work and quick contact via WhatsApp.",
+      live_link: "https://nextavista.webnora.in/",
     },
+    {
+      skill: "Web Developer",
+      web_image: rewari_clinic,
+      topic_name: "Rewari Clinic",
+      description:
+        "A modern medical clinic website for Rewari Clinic, Rajpura, featuring clinic timings, live open status, services, patient reviews and quick call & directions.",
+      live_link: "https://rewariclinic.webnora.in/",
+    },
+    {
+      skill: "Web Developer",
+      web_image: new_jodhpur_namkin,
+      topic_name: "New Jodhpur Sweets & Namkeens",
+      description:
+        "A vibrant website for a highway sweets & namkeen shop, showcasing bestsellers, menu, bulk orders and easy directions for travellers.",
+      live_link: "https://newjodhpurnamkin.webnora.in/",
+    },
+    {
+      skill: "Web Developer",
+      web_image: anand_sweets,
+      topic_name: "Anand Sweets",
+      description:
+        "An elegant sweet shop website for Anand Sweets, Bengaluru, featuring the menu, festive gifting, catering, and online ordering via WhatsApp.",
+      live_link: "https://anadsweets.webnora.in/",
+    },
+    {
+      skill: "Web Developer",
+      web_image: gopal_sweets,
+      topic_name: "Gopal Sweets",
+      description:
+        "A rich restaurant & sweets website for Gopal Sweets, Chandigarh, with menu highlights, reviews, online ordering and table reservations.",
+      live_link: "https://gopalsweets.webnora.in/",
+    },
+    //   {
+    //   skill: "Web Developer",
+    //   web_image: siiamiihub,
+    //   topic_name: "SiamiiMart",
+    //   description:
+    //     "WaterAtDoor is an online platf It offers secure payments, fast delivery, and quality products delivered conveniently to your doorstep.",
+    //   live_link: "https://localmall.siamii.com/",
+    // },
      {
       skill: "Web Developer",
       web_image: Water_atdoor,
